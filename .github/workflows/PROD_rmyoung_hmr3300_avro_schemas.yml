@@ -13,7 +13,7 @@ jobs:
     #runs-on: ubuntu-latest 
     env:
       PACHD_ADDRESS: grpcs://pachyderm-prod.transitions.gcp.neoninternal.org:443
-      PACH_TOKEN: ${{ secrets.RepoOwnerPachydermCert }}
+      PACH_TOKEN: ${{ secrets.RepoOwnerPachydermProd }}
       REPO: rmyoung_hmr3300_avro_schemas # Pachyderm repo
       BRANCH: master 
       IN_PATHS: 'avro_schemas/rmyoung,avro_schemas/hmr3300' # Comma-separated list (no spaces) to one or more paths or directories. Length must match OUT_PATHS. If directory, all files in directory will be placed in pachyderm at corresponding entry of OUT_PATHS. 
