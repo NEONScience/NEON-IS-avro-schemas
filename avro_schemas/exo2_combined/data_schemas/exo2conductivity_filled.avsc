@@ -1,12 +1,9 @@
 {
     "type": "record",
-    "name": "exo2dissolvedoxygen_filled",
+    "name": "exo2conductivity_filled",
     "namespace": "org.neonscience.schema.device",
-    "doc": "YSI EXO Optical Dissolved Oxygen Smart Sensor Filled Data",
+    "doc": "YSI EXO Conductivity & Temperature Smart Sensor Filled Data",
     "__version": "1.0",
-    "__neon_parts": [
-        "0320170027"
-    ],
     "fields": [
         {
             "name": "readout_time",
@@ -18,36 +15,36 @@
             "__neon_units": "millisecond"
         },
         {
-            "name": "dissolved_oxygen_saturation",
+            "name": "conductivity",
             "type": [
                 "null",
                 "float"
             ],
             "default": null,
-            "doc": "Dissolved oxygen",
-            "__neon_units": "percent",
+            "doc": "Conductivity at ambient temperture",
+            "__neon_units": "microsiemensPerCentimeter",
             "__neon_stream_id": "30"
         },
         {
-            "name": "dissolved_oxygen_saturation_local",
+            "name": "specific_conductance",
             "type": [
                 "null",
                 "float"
             ],
             "default": null,
-            "doc": "Dissolved oxygen reading corrected with temperature and local barometric pressure at the time of calibration: ( local mmHg / 760 mmHg ) x 100 = %Sat",
-            "__neon_units": "percent",
+            "doc": "Conductivity auto-corrected to 25 degrees C",
+            "__neon_units": "microsiemensPerCentimeter",
             "__neon_stream_id": "31"
         },
         {
-            "name": "dissolved_oxygen",
+            "name": "temperature",
             "type": [
                 "null",
                 "float"
             ],
             "default": null,
-            "doc": "Dissolved oxygen concentration reading",
-            "__neon_units": "milligramsPerLiter",
+            "doc": "Temperature in surface water",
+            "__neon_units": "celsius",
             "__neon_stream_id": "32"
         }
     ]

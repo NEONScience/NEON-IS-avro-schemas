@@ -4,9 +4,6 @@
     "namespace": "org.neonscience.schema.device",
     "doc": "YSI EXO Total Algae PC Smart Sensor Log Data",
     "__version": "1.0",
-    "__neon_parts": [
-        "0320170029"
-    ],
     "fields": [
         {
             "name": "source_id",
@@ -14,6 +11,7 @@
                 "null",
                 "string"
             ],
+            "default": null,
             "doc": "Source serial number or MAC address"
         },
         {
@@ -22,6 +20,7 @@
                 "null",
                 "string"
             ],
+            "default": null,
             "doc": "NEON site identifier"
         },
         {
@@ -41,7 +40,7 @@
             ],
             "default": null,
             "doc": "Blue Green Algae Phycocyanin",
-            "__neon_units": "",
+            "__neon_units": "microgramsPerLiter",
             "__neon_stream_id": "30"
         },
         {
@@ -52,7 +51,7 @@
             ],
             "default": null,
             "doc": "Chlorophyll",
-            "__neon_units": "",
+            "__neon_units": "microgramsPerLiter",
             "__neon_stream_id": "31"
         },
         {
@@ -63,7 +62,7 @@
             ],
             "default": null,
             "doc": "Chlorophyll RFU",
-            "__neon_units": "",
+            "__neon_units": "Chlorophyll a relative fluorescence units",
             "__neon_stream_id": "32"
         }
     ]

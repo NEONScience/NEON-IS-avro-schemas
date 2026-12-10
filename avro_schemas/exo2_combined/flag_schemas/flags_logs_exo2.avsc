@@ -10,13 +10,14 @@
         "type": "long",
         "logicalType": "timestamp-millis"
       },
-      "doc": "Timestamp of readout expressed in milliseconds since epoch"
+      "doc": "Timestamp of readout expressed in milliseconds since epoch",
+      "__neon_units": "millisecond"
     },
     {
       "name": "sensorDepthLogDataQF",
       "type": [
         "null",
-        "int"
+        "int8"
         ],
       "default": null,
       "doc": "Quality flag for sensor depth logged data (1=fail, 0=pass, -1=NA (i.e., could not be run))",

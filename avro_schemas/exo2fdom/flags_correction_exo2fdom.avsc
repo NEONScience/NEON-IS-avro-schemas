@@ -17,7 +17,7 @@
       "name": "fDOMTempQF",
       "type": [
         "null",
-        "int"
+        "int8"
         ],
       "default": null,
       "doc": "Quality flag indicating that fDOM temperature corrections were applied = 0 or unable to be applied = 1."
@@ -26,7 +26,7 @@
       "name": "fDOMAbsQF",
       "type": [
         "null",
-        "int"
+        "int8"
         ],
       "default": null,
       "doc": "Quality flag indicating that fDOM absorbance corrections were applied = 0; unable to be applied = 1; absorbance values were high = 2; calculated correction factor was 1 (i.e. no absorbance correction was made) = 3."

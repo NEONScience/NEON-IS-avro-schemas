@@ -10,7 +10,8 @@
         "type": "long",
         "logicalType": "timestamp-millis"
       },
-      "doc": "Timestamp of readout expressed in milliseconds since epoch"
+      "doc": "Timestamp of readout expressed in milliseconds since epoch",
+      "__neon_units": "millisecond"
     },
     {
       "name": "dissolvedOxygenLogDataQF",

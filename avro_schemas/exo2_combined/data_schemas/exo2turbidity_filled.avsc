@@ -4,9 +4,6 @@
     "namespace": "org.neonscience.schema.device",
     "doc": "YSI EXO Turbidity Smart Sensor Filled Data",
     "__version": "1.0",
-    "__neon_parts": [
-        "0320170028"
-    ],
     "fields": [
         {
             "name": "readout_time",
