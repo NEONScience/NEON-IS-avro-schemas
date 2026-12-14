@@ -17,7 +17,7 @@
       "name": "dissolvedOxygenLogDataQF",
       "type": [
         "null",
-        "int"
+        "int8"
         ],
       "default": null,
       "doc": "Quality flag for dissolved oxygen concentration log data  (1=fail, 0=pass, -1=NA (i.e., could not be run))",
@@ -27,7 +27,7 @@
       "name": "seaLevelDOSatLogDataQF",
       "type": [
         "null",
-        "int"
+        "int8"
         ],
       "default": null,
       "doc": "Quality flag for sea level dissolved oxygen saturation log data  (1=fail, 0=pass, -1=NA (i.e., could not be run))",
@@ -37,7 +37,7 @@
       "name": "localDOSatLogDataQF",
       "type": [
         "null",
-        "int"
+        "int8"
         ],
       "default": null,
       "doc": "Quality flag for local dissolved oxygen saturation log data  (1=fail, 0=pass, -1=NA (i.e., could not be run))",

@@ -54,7 +54,7 @@
       "name": "spectrumCount",
       "type": [
         "null",
-        "int"
+        "int16"
         ],
       "default": null,
       "doc": "The number of absorbance spectra (AKA SUNA light frames) that were averaged to correct the fDOM and or chla data. Up to 50 light frames will be averaged",
