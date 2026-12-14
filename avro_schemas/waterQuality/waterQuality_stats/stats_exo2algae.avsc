@@ -48,7 +48,7 @@
         ],
       "default": null,
       "doc": "Fluorescence response to chlorophyll a",
-      "__neon_units": "microgramsPerLiter"
+      "__neon_units": "NA"
     },
     {
       "name": "chlaRelFluoroExpUncert",
@@ -58,7 +58,7 @@
         ],
       "default": null,
       "doc": "Expanded uncertainty for fluorescence response to chlorophyll a",
-      "__neon_units": "microgramsPerLiter"
+      "__neon_units": "NA"
     }
 	]
 }
