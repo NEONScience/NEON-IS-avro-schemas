@@ -273,7 +273,7 @@
       "__neon_units": "NA"
     },
     {
-      "name": "seaLevelDOSatSuspectCal",
+      "name": "seaLevelDOSatSuspectCalQF",
       "type": [
         "null",
         "int8"
@@ -293,7 +293,7 @@
       "__neon_units": "NA"
     },
     {
-      "name": "localDOSatSuspectCal",
+      "name": "localDOSatSuspectCalQF",
       "type": [
         "null",
         "int8"
