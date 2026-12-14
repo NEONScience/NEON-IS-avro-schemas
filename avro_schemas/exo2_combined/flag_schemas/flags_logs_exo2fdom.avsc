@@ -14,7 +14,7 @@
       "__neon_units": "millisecond"
     },
     {
-      "name": "fdomLogDataQF",
+      "name": "fDOMLogDataQF",
       "type": [
         "null",
         "int"
