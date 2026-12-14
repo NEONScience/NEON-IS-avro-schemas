@@ -4,6 +4,7 @@ on:
     branches:
       - 'master'
     paths:
+      - 'avro_schemas/exo2_combined/**'
       - 'avro_schemas/exo2/**'
       - 'avro_schemas/exo2algae/**'
       - 'avro_schemas/exo2conductivity/**'
