@@ -1,6 +1,6 @@
 {
   "type": "record",
-  "name": "flags_specific_exof2dom",
+  "name": "flags_specific_exo2fdom",
   "namespace": "org.neonscience.schema.dp01",
   "doc": "Combined flags for exo2fdom sensor",
   "fields": [

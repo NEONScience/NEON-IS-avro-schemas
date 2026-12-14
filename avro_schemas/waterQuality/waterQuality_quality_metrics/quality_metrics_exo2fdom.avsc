@@ -1,6 +1,6 @@
 {
   "type": "record",
-  "name": "quality_metrics_exof2dom",
+  "name": "quality_metrics_exo2fdom",
   "namespace": "org.neonscience.schema.dp01",
   "doc": "Instantaneous Quality metrics for exo2fdom sensor",
   "fields": [

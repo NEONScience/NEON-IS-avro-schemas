@@ -14,7 +14,7 @@
       "__neon_units": "millisecond"
     },
     {
-      "name": "specificCondLogDataQF",
+      "name": "specificConductanceLogDataQF",
       "type": [
         "null",
         "int"
@@ -24,7 +24,7 @@
       "__neon_units": "NA"
     },
     {
-      "name": "surfaceWaterTempLogDataQF",
+      "name": "waterTempLogDataQF",
       "type": [
         "null",
         "int"

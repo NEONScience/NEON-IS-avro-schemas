@@ -63,7 +63,7 @@
       "__neon_units": "NA"
     },
     {
-      "name": "sensorDepthPersistenceQF",
+      "name": "sensorDepthPersistQF",
       "type": [
         "null",
         "int8"
