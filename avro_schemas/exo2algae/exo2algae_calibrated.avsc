@@ -1,0 +1,48 @@
+{
+    "type": "record",
+    "name": "exo2algae_calibrated",
+    "namespace": "org.neonscience.schema.device",
+    "doc": "Calibrated YSI EXO Total Algae PC Smart Sensor",
+    "__version": "1.0",
+    "fields": [
+        {
+            "name": "readout_time",
+            "type": {
+                "type": "long",
+                "logicalType": "timestamp-millis"
+            },
+            "doc": "Timestamp of readout expressed in milliseconds since epoch",
+            "__neon_units": "millisecond"
+        },
+        {
+            "name": "blueGreenAlgaePhycocyanin",
+            "type": [
+                "null",
+                "float"
+            ],
+            "default": null,
+            "doc": "Blue-green algae phycocyanin concentration in water",
+            "__neon_units": "microgramsPerLiter"
+        },
+        {
+            "name": "chlorophyll",
+            "type": [
+                "null",
+                "float"
+            ],
+            "default": null,
+            "doc": "Chlorophyll a concentration in water",
+            "__neon_units": "microgramsPerLiter"
+        },
+	    {
+            "name": "chlaRelativeFluorescence",
+            "type": [
+                "null",
+                "float"
+            ],
+            "default": null,
+            "doc": "Chlorophyll a relative fluorescence units",
+            "__neon_units": "NA"
+        }
+    ]
+}
